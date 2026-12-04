@@ -1,6 +1,7 @@
 ---
 name: netra-illustration
-description: Draw new Netra empty-state or spot illustrations in the house style of the shipped pack (public/empty-states, the Figma "Netra - Product" illustrations): quiet graphite objects at 240x180, top-lit gradients, a white rim, a soft drop shadow, dashed outlines for what is missing, and a light round badge (+, up, play, clock, x). Use when the user asks for a new illustration, an empty-state picture, art for an overview card or a page that has none, a variant of an existing one, or "an illustration like the ones we have". Not for Hairline figures (that is hairline-create) or for icons (Lucide).
+description: >-
+  Draw new Netra empty-state or spot illustrations in the house style of the shipped pack (public/empty-states, the Figma "Netra - Product" illustrations): quiet graphite objects at 240x180, top-lit gradients, a white rim, a soft drop shadow, dashed outlines for what is missing, and a light round badge (+, up, play, clock, x). Use when the user asks for a new illustration, an empty-state picture, art for an overview card or a page that has none, a variant of an existing one, or "an illustration like the ones we have". Not for Hairline figures (that is hairline-create) or for icons (Lucide).
 ---
 
 # Netra illustrations
