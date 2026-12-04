@@ -8,7 +8,7 @@ light round badge (+, up, play, clock, x).
 ## Install
 
 ```
-npx skills add shamil-designer/netra-illustration
+npx skills add mohammedshamil-kv/netra-illustration
 ```
 
 Copies the skill to `~/.claude/skills/netra-illustration`. Use
