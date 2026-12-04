@@ -1,0 +1,24 @@
+{
+  "name": "netra-illustration",
+  "version": "0.1.0",
+  "description": "Claude Code skill: draw Netra empty-state illustrations in the house style (240x180 graphite objects, rims, shadows, dashed slots, badges).",
+  "bin": {
+    "netra-illustration": "bin/install.js"
+  },
+  "files": [
+    "bin",
+    "skills"
+  ],
+  "keywords": [
+    "claude-code",
+    "skills",
+    "illustration",
+    "empty-state",
+    "svg"
+  ],
+  "author": "Shamil <shamil@keyvalue.systems>",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=16"
+  }
+}
